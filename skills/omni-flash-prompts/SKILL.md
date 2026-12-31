@@ -23,7 +23,7 @@ Si existen `Mi negocio/ficha.md` (la arma el director), `Mi estilo/estilo.json` 
 
 ## Lo que ya está comprobado (no lo discutas)
 - **Omni Flash vive en Google Flow** (https://labs.google/flow) y genera **rostro y voz juntos**: no hace falta ElevenLabs para la voz ni HeyGen para el avatar.
-- **50 créditos gratis por día** (a noviembre de 2026; Google puede cambiarlo). Con **Omni Flash 1.2** salen casi **2 videos al día**. Dilo así, sin prometer más.
+- **50 créditos gratis por día** (Google puede cambiarlo). A 3 créditos por segundo en 720p salen unos **16 s de video al día**, o unos 50 s en 360p. Un reel de 5 o 6 tomas puede tomar dos días: reparte las tomas y completa con tomas sin avatar y fotos. Dilo así, sin prometer más.
 - **1.2:** clips de 3 a 15 s (sin plan de Google AI, de 3 a 10 s), más consistencia de rostro y ropa, mejor sincronía labial, varios hablantes, referencias de personaje, producto y estilo.
 - **Usa siempre 1.2.** La 1.1 salió de Flow el 5 de diciembre de 2026.
 - **Costo visto en pantalla (plan gratis, 16-dic-2026):** 3 créditos por segundo en 720p (6 s = 18) y unos 10 créditos por 10 s en 360p. Las imágenes con Nano Banana 2.1 no gastan créditos. Flow muestra el costo antes de generar: confírmalo ahí.
